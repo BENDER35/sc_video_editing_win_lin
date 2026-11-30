@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+e910760023e31191dd8d081021f924bf60afa29ee317e0bb98e85e5b4911d53f  sc_video_editing_win_lin_v1.0.0.zip
+f04fed69bb4da5f2b51ed9a3d7ff1dfeb975e9f0db979a5deaeef81b1c942778  install_video_editing.ps1
